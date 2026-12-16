@@ -17,8 +17,7 @@ class Main {
 
 
 2. Sum of First N Natural Numbers
-Concept: Direct recursion
-
+Concept: Direct recursion.
 
 class Main {
     public static int SumOfN(int n) {
@@ -39,6 +38,8 @@ class Main {
 
 3. Print Numbers from 1 to N
 Concept: Recursion with printing during backtracking (unwinding).
+
+
 class Main {
     public static void print1toN(int n) {
         if (n == 0) {
@@ -58,6 +59,8 @@ class Main {
 
 4. Print Numbers from N to 1
 Concept: Recursion with printing before the recursive call.
+
+
 class Main {
     public static void print1toN(int n) {
         if (n == 0) {
@@ -79,6 +82,8 @@ class Main {
 
 5. Fibonacci Number
 Concept: Multiple recursive calls.
+
+
 class Main {
     public static int fab(int n) {
         if (n == 0) {
@@ -99,4 +104,82 @@ class Main {
 
 
 6. Climbing Stairs
+concept : Multiple reccursive calls.
+
+
+public class Main
+{
+    public static int climbingStairs(int n){
+        if(n==0||n==1){
+            return 1;
+        }
+        if(n==2){
+            return 2;
+        }
+        return climbingStairs(n-1) + climbingStairs(n-2);
+    }
+	public static void main(String[] args) {
+		System.out.println(climbingStairs(3));
+	}
+}
+
+
+7. Tribonocci Series
+
+public class Main
+{
+    public static int tribonocci(int n){
+        if(n==0){
+            return 0;
+        }
+        if(n==1||n==2){
+            return 1;
+        }
+        return tribonocci(n-1) + tribonocci(n-2) + tribonocci(n-3);
+    }
+	public static void main(String[] args) {
+		System.out.println(tribonocci(5));
+	}
+}
+
+
+8. Tailing problem 2xn:
+
+public class Main
+{   public static int tailing(int n){
+    if(n==0||n==1){
+        return 1;
+    }
+    if(n==2){
+        return 2;
+    }
+    return tailing(n-1) + tailing(n-2);
+}
+	public static void main(String[] args) {
+		System.out.println(tailing(5));
+	}
+}
+
+
+
+
+9. Binary strings with no consecutive ones :
+
+
+public class Main
+{   public static int noConOnes(int n){
+    if(n==0){
+        return 1;
+    }
+    if(n==1){
+        return 2;
+    }
+    return noConOnes(n-1) + noConOnes(n-2);
+}
+	public static void main(String[] args) {
+		System.out.println(noConOnes(3));
+	}
+}
+
+
 
